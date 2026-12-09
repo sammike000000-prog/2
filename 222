@@ -18,6 +18,7 @@ https://ca1.buximedia.com/coa/alkalema/tracks-v1a1/mono.m3u8
 #EXTINF:0,CSAT
 https://m1.livecdn.io/csat.tv/csat.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AlMasriyah.eg@SD",Al Masriyah (1080p)
+https://live.eu-north-1b.cf.dmcdn.net/sec2(QzasYTQV8eheU_8yjs_R1byHH6CT6o0cEUeab3mPnxn08eveVaEUIJaZonZfcQEpog-HGaRcWp90NPeGL9uMdOMCv4nMrM7hMN_gX0kTIFI3pFwiTn0DZJOvVzHushQlpmt--G67hhrc6Xrxe7OrCyUIveLIK9wcmNIfRHn0qyTxW0_Cvf4EJ8dcqYVBjbkg)/dm/003/3/x84nun4/s/live-aac-128.m3u8
 https://live.eu-north-1b.cf.dmcdn.net/sec2(Eu3JKTNh7L0sggQrTHWWv_0ydwgVb0MMu4WNCAjTZBLPVyEgN3vKwXPLpUoDrDuUxyOkmadV3dvcN3VPvBNbvISfcXlZOwitQEqDHz1zj6fPpQGanyy0GJSy4aNv9EsVWwwdOxlVw-XSu1b7CueiPKkBiyAioYtmO4XQwJ_BwhXdAPkokQ_dIhtOQosMIYgL)/dm/006/3/x856hbh/s/live-h264-480.m3u8
 #EXTINF:-1 tvg-id="ATVSat.us@SD",ATVSat (1080p) [Not 24/7]
 https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
